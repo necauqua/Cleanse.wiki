@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
+## [1.12-1.0.1.0] 12021-02-04
+### Changed
+  - rewrote half of the mod (it's very small anyway) to eliminate a lot of issues and make it a bit cleaner
+  - now time is counted in ticks and not milliseconds, config entry changed from `delay` to `timeout` so that old configs that defaulted to 1000 ms would not now mean 1000 ticks (which is 50 seconds)
+### Fixed
+  - the mod was not doing its job when opening a world after previously closing a world or similar
+  - a lot of other possible inconsistencies like the above
+
 ## [1.12-1.0.0.0] 12021-02-02
 ### Added
   - The mod and its contents
