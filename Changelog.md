@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
+## [1.15-4.0.0.0] 12021-02-05
+### Changed
+  - Updated the mod to work on 1.15 versions
+
 ## [1.14-3.0.0.0] 12021-02-05
 ### Changed
   - Updated the mod to work on 1.14 versions
