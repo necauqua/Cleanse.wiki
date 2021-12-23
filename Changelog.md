@@ -7,6 +7,10 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical and
 
 ## [1.17-6.0.0.0] 12021-12-23
 ### Changed
+  - Updated the mod to work on 1.17 versions
+
+## [1.16-5.0.0.0] 12021-02-05
+### Changed
   - Updated the mod to work on 1.16 versions
 
 ## [1.15-4.0.0.0] 12021-02-05
